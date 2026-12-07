@@ -1,0 +1,4 @@
+Model,Success Rate (%),Avg Reward,Avg Steps,Avg Illegal Actions,Train Time (s)
+Random Baseline,0.5,-396.23,99.92,32.94,0.0
+Tabular Q-Learning (5-Seed Mean),100.0,8.15,12.85,0.0,4.0
+Deep Q-Network (PyTorch DQN),70.5,-23.66,38.47,0.0,118.46

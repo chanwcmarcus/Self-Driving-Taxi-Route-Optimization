@@ -1,0 +1,12 @@
+Experiment,Setting,Success Rate (%),Avg Reward,Avg Steps,Avg Illegal Actions
+Alpha Sweep,alpha=0.05,26.0,-119.95,76.495,5.435
+Alpha Sweep,alpha=0.1,78.0,-15.08,31.46,0.0
+Alpha Sweep,alpha=0.5,100.0,8.135,12.865,0.0
+Alpha Sweep,alpha=0.9,100.0,8.095,12.905,0.0
+Gamma Sweep,gamma=0.5,27.500000000000004,-69.53,75.305,0.0
+Gamma Sweep,gamma=0.8,60.0,-34.305,46.905,0.0
+Gamma Sweep,gamma=0.95,77.0,-38.71,32.38,2.5
+Gamma Sweep,gamma=0.99,78.0,-15.08,31.46,0.0
+Decay Sweep,decay=0.99,81.5,-33.69,28.485,2.48
+Decay Sweep,decay=0.995,78.0,-15.08,31.46,0.0
+Decay Sweep,decay=0.999,76.5,-16.66,32.725,0.0
